@@ -48619,8 +48619,8 @@
   },
   {
    "path": "Data/Skill_Magic_Main_us.tbl",
-   "sha256": "a5eac9ace367e8abd92637ab431efadad5484b71ad9abdba0638fe2d85719432",
-   "bytes": 377874,
+   "sha256": "d213ef170991e8dff8ad82475f3602513148e145e9779bf302a1167e3621799e",
+   "bytes": 378504,
    "provenance": "existing-fork-table",
    "sourceSha256": null
   },
@@ -48675,7 +48675,7 @@
   },
   {
    "path": "Data/skill_magic_3.tbl",
-   "sha256": "348a40506786d4b2519f4fc77e9f57b50c4e0050a1d1e663ef8b792aff10c9ba",
+   "sha256": "3a767b27484a9d3c8a7e582afcebf10b6708b21582c920fe86141e0b91c0d6bb",
    "bytes": 20868,
    "provenance": "existing-fork-table",
    "sourceSha256": null
